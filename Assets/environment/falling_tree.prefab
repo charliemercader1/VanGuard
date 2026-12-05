@@ -1,0 +1,112 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &7966301242497576339
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 58d0c353a5e712940bd06943b3773e49, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 307.8633
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 58d0c353a5e712940bd06943b3773e49, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 66.95599
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 58d0c353a5e712940bd06943b3773e49, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 65.66498
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 58d0c353a5e712940bd06943b3773e49, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 54.865944
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 58d0c353a5e712940bd06943b3773e49, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -4.296198
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 58d0c353a5e712940bd06943b3773e49, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 16.143845
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 58d0c353a5e712940bd06943b3773e49, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6041084
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 58d0c353a5e712940bd06943b3773e49, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.6041084
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 58d0c353a5e712940bd06943b3773e49, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.36749575
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 58d0c353a5e712940bd06943b3773e49, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.36749575
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 58d0c353a5e712940bd06943b3773e49, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -89.98
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 58d0c353a5e712940bd06943b3773e49, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 58d0c353a5e712940bd06943b3773e49, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -62.627
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 58d0c353a5e712940bd06943b3773e49, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: -6478536213147159724, guid: a2599cb735097614689f02e39da59acc, type: 3}
+    - target: {fileID: -7511558181221131132, guid: 58d0c353a5e712940bd06943b3773e49, type: 3}
+      propertyPath: m_Materials.Array.data[1]
+      value: 
+      objectReference: {fileID: 2100000, guid: ec56fb115abb70a40b870f847948009e, type: 2}
+    - target: {fileID: 919132149155446097, guid: 58d0c353a5e712940bd06943b3773e49, type: 3}
+      propertyPath: m_Name
+      value: falling_tree
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 58d0c353a5e712940bd06943b3773e49, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 58d0c353a5e712940bd06943b3773e49, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5670554335776988949}
+  m_SourcePrefab: {fileID: 100100000, guid: 58d0c353a5e712940bd06943b3773e49, type: 3}
+--- !u!1 &7083200227898757314 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 58d0c353a5e712940bd06943b3773e49, type: 3}
+  m_PrefabInstance: {fileID: 7966301242497576339}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &5670554335776988949
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7083200227898757314}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.020041117, y: 0.020000024, z: 0.020000031}
+  m_Center: {x: -0.000020558016, y: 1.7154944e-11, z: 2.0406688e-11}

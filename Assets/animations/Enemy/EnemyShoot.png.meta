@@ -1,0 +1,576 @@
+fileFormatVersion: 2
+guid: b2dc5041fb3a099468a45254a9af36ed
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EnemyShoot_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4324.8
+        width: 1921.2
+        height: 1081.2
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0162701a5cf8d2f4f83e3f33077c5a1e
+      internalID: -579671050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyShoot_1
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 4324.8
+        width: 1921.2
+        height: 1081.2
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d91ffd4d16d3f7f42abb70c491ec2fd0
+      internalID: -222588469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyShoot_2
+      rect:
+        serializedVersion: 2
+        x: 3842
+        y: 4324.8
+        width: 1921.2
+        height: 1081.2
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 767c62d2a4749dc47a58ac811fb4779a
+      internalID: 2132458659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyShoot_3
+      rect:
+        serializedVersion: 2
+        x: 5763
+        y: 4324.8
+        width: 1921.2
+        height: 1081.2
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c6ba0cd5c2c51748876f709d035c7cf
+      internalID: 391083515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyShoot_4
+      rect:
+        serializedVersion: 2
+        x: 7684
+        y: 4324.8
+        width: 1921.2
+        height: 1081.2
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69a78ffdee768fb409aecc3d51f4d195
+      internalID: -1778982219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyShoot_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3243.8
+        width: 1921.2
+        height: 1081.2
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98acb269aecf0544791fe08a185e1ea2
+      internalID: -1914405195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyShoot_6
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 3243.8
+        width: 1921.2
+        height: 1081.2
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 044f69efcd9fad44a925d06b3cecffa3
+      internalID: 366377277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyShoot_7
+      rect:
+        serializedVersion: 2
+        x: 3842
+        y: 3243.8
+        width: 1921.2
+        height: 1081.2
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 440a97891701a9541a951bacabb162ff
+      internalID: 1793080922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyShoot_8
+      rect:
+        serializedVersion: 2
+        x: 5763
+        y: 3243.8
+        width: 1921.2
+        height: 1081.2
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a566b9829d30434e9d9b5b11d3085e3
+      internalID: 1594252751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyShoot_9
+      rect:
+        serializedVersion: 2
+        x: 7684
+        y: 3243.8
+        width: 1921.2
+        height: 1081.2
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13c0d2e473975394ca36487d6fa62879
+      internalID: -705005600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyShoot_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2162.8
+        width: 1921.2
+        height: 1081.2
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55115f33657a18747b53aad2d171dccc
+      internalID: -760289823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyShoot_11
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 2162.8
+        width: 1921.2
+        height: 1081.2
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16126eab18bf846439a9d97b1264df6b
+      internalID: -730384126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyShoot_12
+      rect:
+        serializedVersion: 2
+        x: 3842
+        y: 2162.8
+        width: 1921.2
+        height: 1081.2
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fee812519868f9b4f85faca59eb46bca
+      internalID: 1387613600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyShoot_13
+      rect:
+        serializedVersion: 2
+        x: 5763
+        y: 2162.8
+        width: 1921.2
+        height: 1081.2
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 597507cdd523c1d49bf485996fdc1a65
+      internalID: -1464294569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyShoot_14
+      rect:
+        serializedVersion: 2
+        x: 7684
+        y: 2162.8
+        width: 1921.2
+        height: 1081.2
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abd558687cea28e419ce3b49a92979e4
+      internalID: -2145409478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyShoot_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1081.8
+        width: 1921.2
+        height: 1081.2
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fb14a9f25f8ad44faf0e7c0fba727e8
+      internalID: -1156186517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyShoot_16
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 1081.8
+        width: 1921.2
+        height: 1081.2
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d1311d2102294648a59670d3036c2a3
+      internalID: 1922006616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyShoot_17
+      rect:
+        serializedVersion: 2
+        x: 3842
+        y: 1081.8
+        width: 1921.2
+        height: 1081.2
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5de25006cd05bfe488cfd89c438b41b7
+      internalID: 1225984281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyShoot_18
+      rect:
+        serializedVersion: 2
+        x: 5763
+        y: 1081.8
+        width: 1921.2
+        height: 1081.2
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35a257682d243c2499b7cecf3d03131f
+      internalID: -1333493493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyShoot_19
+      rect:
+        serializedVersion: 2
+        x: 7684
+        y: 1081.8
+        width: 1921.2
+        height: 1081.2
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f10e5729c00847b4393c679590f6214b
+      internalID: 1763197577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyShoot_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0.8000488
+        width: 1921.2
+        height: 1081.2
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b45faf862082d88458f63560432462d7
+      internalID: -53579064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 9a3e326f1e187dc4da8b727657fb4e45
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      EnemyShoot_0: -579671050
+      EnemyShoot_1: -222588469
+      EnemyShoot_10: -760289823
+      EnemyShoot_11: -730384126
+      EnemyShoot_12: 1387613600
+      EnemyShoot_13: -1464294569
+      EnemyShoot_14: -2145409478
+      EnemyShoot_15: -1156186517
+      EnemyShoot_16: 1922006616
+      EnemyShoot_17: 1225984281
+      EnemyShoot_18: -1333493493
+      EnemyShoot_19: 1763197577
+      EnemyShoot_2: 2132458659
+      EnemyShoot_20: -53579064
+      EnemyShoot_3: 391083515
+      EnemyShoot_4: -1778982219
+      EnemyShoot_5: -1914405195
+      EnemyShoot_6: 366377277
+      EnemyShoot_7: 1793080922
+      EnemyShoot_8: 1594252751
+      EnemyShoot_9: -705005600
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
